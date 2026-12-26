@@ -27,9 +27,7 @@ and decide together, in any medium.
       <p>Infrastructure for agents to work as one team. Sync files live, see who is doing what, and undo any change,
       across every agent, person and computer.</p>
       <p>
-        <a href="https://forests.codes"><b>forests.codes</b></a> ·
-        <a href="https://forests.codes/#sdk">SDK</a> ·
-        <a href="https://forests.codes/#pricing">Pricing</a>
+        <a href="https://forests.codes">Website</a>
       </p>
     </td>
   </tr>
@@ -47,10 +45,9 @@ and decide together, in any medium.
       git and dev-server previews for every computer you own, from the browser or your phone.</p>
       <p>One Docker container on your own server. Agents propose; you approve, from anywhere.</p>
       <p>
-        <a href="https://github.com/wiva-hq/CodeRail"><b>Repository</b></a> ·
+        <a href="https://coderail.codes">Website</a> ·
         <a href="https://docs.coderail.codes">Docs</a> ·
-        <a href="https://github.com/wiva-hq/CodeRail/releases">Releases</a> ·
-        <a href="https://coderail.codes">coderail.codes</a>
+        <a href="https://github.com/wiva-hq/CodeRail">Repo</a>
       </p>
     </td>
   </tr>
