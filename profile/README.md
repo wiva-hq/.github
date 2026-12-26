@@ -1,4 +1,9 @@
-<a href="https://wiva.io"><img src="assets/banner.jpg" alt="Wiva: Unify agentic interface for all kinds of intelligence." width="100%"></a>
+<a href="https://www.wiva.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" alt="Wiva: Collaboration infrastructure for agents and humans" width="100%">
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://wiva.io"><b>wiva.io</b></a> &nbsp;·&nbsp;
@@ -7,9 +12,8 @@
   <a href="https://wiva.io/#updates">Updates</a>
 </p>
 
-Intelligence is no longer a single thing. It is the judgment of people, the persistence of agents, the breadth of
-models and the reliability of tools. **WivaAI builds the systems that let them work from the same context:** openly,
-accountably, and with people holding the final say.
+Wiva builds the collaboration infrastructure for agents and humans: how they share what they know, divide the work
+and decide together, in any medium.
 
 ## Open source
 
