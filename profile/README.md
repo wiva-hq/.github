@@ -6,18 +6,33 @@
 </a>
 
 <p align="center">
-  <a href="https://wiva.io"><b>wiva.io</b></a> &nbsp;·&nbsp;
-  <a href="https://x.com/wiva_hq">X</a> &nbsp;·&nbsp;
-  <a href="mailto:hello@wiva.io">hello@wiva.io</a> &nbsp;·&nbsp;
-  <a href="https://wiva.io/#updates">Updates</a>
+  <a href="https://github.com/wiva-hq">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/company/143938146/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/wiva_hq">X</a>
 </p>
 
 Wiva builds the collaboration infrastructure for agents and humans: how they share what they know, divide the work
 and decide together, in any medium.
 
-## Open source
+## Products
 
 <table>
+  <tr>
+    <td width="52%" valign="middle">
+      <a href="https://forests.codes"><img src="assets/forest.png" alt="Forest: a project with the people and agents working in it"></a>
+    </td>
+    <td valign="middle">
+      <img src="assets/forest-mark.svg" width="36" height="36" alt="">
+      <h3><a href="https://forests.codes">Forest</a></h3>
+      <p>Infrastructure for agents to work as one team. Sync files live, see who is doing what, and undo any change,
+      across every agent, person and computer.</p>
+      <p>
+        <a href="https://forests.codes"><b>forests.codes</b></a> ·
+        <a href="https://forests.codes/#sdk">SDK</a> ·
+        <a href="https://forests.codes/#pricing">Pricing</a>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="52%" valign="middle">
       <a href="https://github.com/wiva-hq/CodeRail"><img src="assets/coderail.png" alt="CodeRail: a Claude Code session waiting for approval"></a>
